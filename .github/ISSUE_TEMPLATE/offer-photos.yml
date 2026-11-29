@@ -1,0 +1,52 @@
+name: Offer Photos
+description: Offer photos you took for Sway Things to use as wallpapers
+type: Feature
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for offering your photos! They would be downloaded by Sway Things users as wallpapers, under the terms in
+        [LICENSE](https://github.com/mowi12/sway-things-wallpapers/blob/main/LICENSE): you keep all rights, and they may
+        only be used as a desktop wallpaper with Sway Things.
+
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Rights and terms
+      options:
+        - label: I took these photos myself, or I am authorized by their photographer to offer them
+          required: true
+        - label: I agree that the photos are published here under the terms in LICENSE
+          required: true
+        - label: The photos show no person who could be recognized, or everyone shown has agreed
+          required: true
+
+  - type: input
+    id: photographer
+    attributes:
+      label: Name for the credit
+      description: How the photographer should be named in the photos' metadata and in the app.
+      placeholder: e.g. Jane Doe
+    validations:
+      required: true
+
+  - type: textarea
+    id: photos
+    attributes:
+      label: Which photos?
+      description: |
+        A short title for each photo and the year it was taken. Attach small previews or link to them; the full-size
+        files come in the pull request (see CONTRIBUTING.md) or we ask you for them.
+
+        Tip: You can drag and drop files here.
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Anything else?
+      description: Anything we should know, e.g. whether you'd like to open the pull request yourself.
+    validations:
+      required: false

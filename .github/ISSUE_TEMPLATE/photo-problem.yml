@@ -1,0 +1,56 @@
+name: Problem with a Photo
+description: A wrong credit, a broken file, personal data in a photo, or a takedown request
+type: Bug
+
+body:
+  - type: checkboxes
+    id: existing-issue
+    attributes:
+      label: Is there an existing issue for this?
+      description: Please check whether this problem has already been reported.
+      options:
+        - label: I have searched the existing issues
+          required: true
+
+  - type: input
+    id: photo
+    attributes:
+      label: Which photo?
+      description: Its path in this repository, or its title.
+      placeholder: e.g. photos/christoph-schmid/rocky-coast.jpg
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem is it?
+      options:
+        - Wrong or missing credit (photographer, copyright, title)
+        - Broken file or wrong checksum
+        - Personal data (GPS position, serial number, a recognizable person)
+        - Takedown request
+        - Something else
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What is wrong?
+      description: |
+        Describe the problem as precisely as possible. For a takedown request, say who you are and why the photo has to
+        go; we may ask you to confirm it privately.
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Anything else?
+      description: |
+        Links, screenshots, or other context.
+
+        Tip: You can drag and drop files here.
+    validations:
+      required: false
