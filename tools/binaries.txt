@@ -1,0 +1,7 @@
+# The check tools CI downloads from GitHub releases, installed by scripts/install-tool.sh. One tool per line:
+#
+#   NAME VERSION SHA256 REPOSITORY TAG ASSET
+#
+# {version} in TAG and ASSET stands for VERSION. SHA256 is the checksum of ASSET, the x86_64 Linux build. To update a
+# tool, change VERSION and SHA256 together: download the new ASSET and run sha256sum on it.
+dprint 0.64.3 f71cb7e22d6776439eba168d5cb296092d6413fea7148fe4d70684a2702a4fee dprint/dprint {version} dprint-x86_64-unknown-linux-gnu.zip
