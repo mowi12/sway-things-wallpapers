@@ -1,0 +1,19 @@
+version = 1
+
+# Everything but the photos is under the license of Sway Things.
+[[annotations]]
+path = [
+  "**.md",
+  "**.yml",
+  "**.yaml",
+  "**.json",
+  "**.toml",
+  "tools/requirements.*",
+  "tools/binaries.txt",
+  ".gitignore",
+  ".gitattributes",
+  ".editorconfig",
+]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 Sway Things contributors"
+SPDX-License-Identifier = "GPL-3.0-or-later"
