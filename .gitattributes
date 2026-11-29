@@ -1,0 +1,2 @@
+# The photos are binary: no text diffs, no line-ending conversion.
+*.jpg binary
