@@ -55,8 +55,8 @@ English, the language of the whole project.
 
 ## Rules (non-negotiable)
 
-1. **Only photos whose photographer agreed to the license in `LICENSE`**, in writing, in the Offer Photos issue or in
-   the pull request that adds them.
+1. **Only photos whose photographer agreed to [the license](LICENSE)**, in writing, in the Offer Photos issue or in the
+   pull request that adds them.
 2. **No personal data in a photo.** Camera serial numbers and GPS positions are stripped, and no photo shows a person
    who could be recognized without their consent.
 3. **A tagged photo never changes.** Tags are never moved or deleted, and a file in a tag is never rewritten in place. A
@@ -89,8 +89,8 @@ English, the language of the whole project.
      -XMP-dc:Title='Lighthouse at dawn' -IPTC:ObjectName='Lighthouse at dawn' photo.jpg
    ```
 
-4. Add it to `wallpapers.toml` with its size in pixels, its size in bytes and its SHA-256, and add the photographer's
-   directory and copyright years to [REUSE.toml](REUSE.toml) if it is a new photographer or a new year.
+4. Add it to [wallpapers.toml](wallpapers.toml) with its size in pixels, its size in bytes and its SHA-256, and add the
+   photographer's directory and copyright years to [REUSE.toml](REUSE.toml) if it is a new photographer or a new year.
 5. Run the checks (see below). `scripts/check-photos.sh` says what doesn't match.
 
 ## Checks

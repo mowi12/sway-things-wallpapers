@@ -17,3 +17,21 @@ path = [
 precedence = "override"
 SPDX-FileCopyrightText = "2026 Sway Things contributors"
 SPDX-License-Identifier = "GPL-3.0-or-later"
+
+# The photos belong to their photographers: they may only be used as wallpapers with Sway Things (see LICENSE).
+[[annotations]]
+path = "photos/niko-burkert/**"
+precedence = "override"
+SPDX-FileCopyrightText = ["2023 Niko Burkert", "2026 Niko Burkert"]
+SPDX-License-Identifier = "LicenseRef-Sway-Things-Wallpapers"
+
+[[annotations]]
+path = "photos/christoph-schmid/**"
+precedence = "override"
+SPDX-FileCopyrightText = [
+  "2022 Christoph Schmid",
+  "2024 Christoph Schmid",
+  "2025 Christoph Schmid",
+  "2026 Christoph Schmid",
+]
+SPDX-License-Identifier = "LicenseRef-Sway-Things-Wallpapers"
