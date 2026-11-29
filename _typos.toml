@@ -1,0 +1,6 @@
+[files]
+# The photos and the npm lock file hold no prose.
+extend-exclude = ["photos/", "tools/package-lock.json"]
+
+[default]
+locale = "en-us"
