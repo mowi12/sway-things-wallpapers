@@ -1,0 +1,34 @@
+# Fields: name; color (6 lowercase hex digits, no #); description (1 to 100 characters);
+# aliases (optional): old names. A label with an old name gets renamed, so issues keep it.
+# Each group has its own hue; the shade within a group carries meaning (see the group comments). The colors and the
+# shared labels are those of mowi12/sway-things.
+
+# area: which part of the repository. Purple, darker = closer to what the app downloads
+- name: "area:photos"
+  color: "3e1f79"
+  description: "photos/ and wallpapers.toml: the photos, their metadata and the index"
+- name: "area:ci"
+  color: "ecd8ff"
+  description: "Workflows, checks and scripts"
+
+# status: why an issue can't move right now. Gray, darker = more stuck
+- name: "status:blocked"
+  color: "424a53"
+  description: "Waiting on another issue or upstream"
+- name: "status:needs-decision"
+  color: "6e7781"
+  description: "The maintainers have to decide before work starts"
+- name: "status:needs-info"
+  color: "afb8c1"
+  description: "Waiting for more information from the reporter"
+- name: "status:needs-permission"
+  color: "8c959f"
+  description: "Waiting for the photographer's written consent to the license"
+
+# GitHub's own labels, recognized by its contributor features. Pink
+- name: "good first issue"
+  color: "bf3989"
+  description: "Good for newcomers"
+- name: "help wanted"
+  color: "ff80c8"
+  description: "Extra attention is needed"
