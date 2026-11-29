@@ -47,3 +47,20 @@ jobs:
         run: npm ci --prefix tools --no-audit --no-fund
       - name: Lint Markdown
         run: scripts/check-markdown.sh
+
+  workflows:
+    name: Lint Workflows
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - name: Check Out Repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install actionlint
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: scripts/install-tool.sh actionlint
+      - name: Lint Workflows
+        run: scripts/check-workflows.sh
