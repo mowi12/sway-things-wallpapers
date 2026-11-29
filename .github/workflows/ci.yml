@@ -146,3 +146,20 @@ jobs:
         env:
           BASE_REF: ${{ github.base_ref }}
         run: scripts/check-commits.sh "origin/$BASE_REF"
+
+  photos:
+    name: Check Photos
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    steps:
+      - name: Check Out Repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install exiftool
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -qq -y --no-install-recommends libimage-exiftool-perl
+      - name: Check Photos
+        run: scripts/check-photos.sh
